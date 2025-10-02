@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "kyvBaq7ch+iUeJISDL6Z2VXwiyu4RxghtAH2BfCfwHa3CQloo57BUk3nbIVPLb9TLfTb60IUC3cgSfTVJItGgA==",
+  "success": true,
+  "projectFilePath": "D:\\Projelerim\\RentalApp\\backend\\RentallApp\\RentallApp.Core\\RentallApp.Core.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\muham\\.nuget\\packages\\microsoft.aspnetcore.http.features\\2.3.0\\microsoft.aspnetcore.http.features.2.3.0.nupkg.sha512",
+    "C:\\Users\\muham\\.nuget\\packages\\microsoft.extensions.primitives\\8.0.0\\microsoft.extensions.primitives.8.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

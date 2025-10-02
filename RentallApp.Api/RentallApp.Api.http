@@ -1,0 +1,6 @@
+@RentallApp.Api_HostAddress = http://localhost:5212
+
+GET {{RentallApp.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,17 @@
+D:\Projelerim\RentalApp\backend\RentallApp\RentallApp.Core\bin\Debug\net8.0\RentallApp.Core.deps.json
+D:\Projelerim\RentalApp\backend\RentallApp\RentallApp.Core\bin\Debug\net8.0\RentallApp.Core.dll
+D:\Projelerim\RentalApp\backend\RentallApp\RentallApp.Core\bin\Debug\net8.0\RentallApp.Core.pdb
+D:\Projelerim\RentalApp\backend\RentallApp\RentallApp.Core\obj\Debug\net8.0\RentallApp.Core.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projelerim\RentalApp\backend\RentallApp\RentallApp.Core\obj\Debug\net8.0\RentallApp.Core.AssemblyInfoInputs.cache
+D:\Projelerim\RentalApp\backend\RentallApp\RentallApp.Core\obj\Debug\net8.0\RentallApp.Core.AssemblyInfo.cs
+D:\Projelerim\RentalApp\backend\RentallApp\RentallApp.Core\obj\Debug\net8.0\RentallApp.Core.csproj.CoreCompileInputs.cache
+D:\Projelerim\RentalApp\backend\RentallApp\RentallApp.Core\obj\Debug\net8.0\RentallApp.Core.dll
+D:\Projelerim\RentalApp\backend\RentallApp\RentallApp.Core\obj\Debug\net8.0\refint\RentallApp.Core.dll
+D:\Projelerim\RentalApp\backend\RentallApp\RentallApp.Core\obj\Debug\net8.0\RentallApp.Core.pdb
+D:\Projelerim\RentalApp\backend\RentallApp\RentallApp.Core\obj\Debug\net8.0\ref\RentallApp.Core.dll
+D:\Projelerim\RentalApp\backend\RentallApp\RentallApp.Core\bin\Debug\net8.0\RentallApp.Shared.dll
+D:\Projelerim\RentalApp\backend\RentallApp\RentallApp.Core\bin\Debug\net8.0\RentallApp.Shared.pdb
+D:\Projelerim\RentalApp\backend\RentallApp\RentallApp.Core\obj\Debug\net8.0\RentallApp.Core.csproj.AssemblyReference.cache
+D:\Projelerim\RentalApp\backend\RentallApp\RentallApp.Core\obj\Debug\net8.0\RentallA.B072D39D.Up2Date
+D:\Projelerim\RentalApp\backend\RentallApp\RentallApp.Core\bin\Debug\net8.0\RentallApp.Entity.dll
+D:\Projelerim\RentalApp\backend\RentallApp\RentallApp.Core\bin\Debug\net8.0\RentallApp.Entity.pdb

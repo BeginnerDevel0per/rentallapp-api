@@ -1,0 +1,12 @@
+D:\Projelerim\RentalApp\backend\RentallApp\RentallApp.Shared\bin\Debug\net8.0\RentallApp.Shared.deps.json
+D:\Projelerim\RentalApp\backend\RentallApp\RentallApp.Shared\bin\Debug\net8.0\RentallApp.Shared.dll
+D:\Projelerim\RentalApp\backend\RentallApp\RentallApp.Shared\bin\Debug\net8.0\RentallApp.Shared.pdb
+D:\Projelerim\RentalApp\backend\RentallApp\RentallApp.Shared\obj\Debug\net8.0\RentallApp.Shared.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projelerim\RentalApp\backend\RentallApp\RentallApp.Shared\obj\Debug\net8.0\RentallApp.Shared.AssemblyInfoInputs.cache
+D:\Projelerim\RentalApp\backend\RentallApp\RentallApp.Shared\obj\Debug\net8.0\RentallApp.Shared.AssemblyInfo.cs
+D:\Projelerim\RentalApp\backend\RentallApp\RentallApp.Shared\obj\Debug\net8.0\RentallApp.Shared.csproj.CoreCompileInputs.cache
+D:\Projelerim\RentalApp\backend\RentallApp\RentallApp.Shared\obj\Debug\net8.0\RentallApp.Shared.dll
+D:\Projelerim\RentalApp\backend\RentallApp\RentallApp.Shared\obj\Debug\net8.0\refint\RentallApp.Shared.dll
+D:\Projelerim\RentalApp\backend\RentallApp\RentallApp.Shared\obj\Debug\net8.0\RentallApp.Shared.pdb
+D:\Projelerim\RentalApp\backend\RentallApp\RentallApp.Shared\obj\Debug\net8.0\ref\RentallApp.Shared.dll
+D:\Projelerim\RentalApp\backend\RentallApp\RentallApp.Shared\obj\Debug\net8.0\RentallApp.Shared.csproj.AssemblyReference.cache

@@ -1,0 +1,49 @@
+{
+  "Files": [
+    {
+      "Id": "D:\\Projelerim\\RentalApp\\backend\\RentallApp\\RentallApp.Api\\wwwroot\\EmailTemplate\\EmailVerificationTemplate.html",
+      "PackagePath": "staticwebassets\\EmailTemplate\\EmailVerificationTemplate.html"
+    },
+    {
+      "Id": "D:\\Projelerim\\RentalApp\\backend\\RentallApp\\RentallApp.Api\\wwwroot\\EmailTemplate\\ForgotPasswordTemplate.html",
+      "PackagePath": "staticwebassets\\EmailTemplate\\ForgotPasswordTemplate.html"
+    },
+    {
+      "Id": "D:\\Projelerim\\RentalApp\\backend\\RentallApp\\RentallApp.Api\\wwwroot\\ProductImages\\9c0fcc28-f9b0-4c2b-838f-4e897f522705.webp",
+      "PackagePath": "staticwebassets\\ProductImages\\9c0fcc28-f9b0-4c2b-838f-4e897f522705.webp"
+    },
+    {
+      "Id": "D:\\Projelerim\\RentalApp\\backend\\RentallApp\\RentallApp.Api\\wwwroot\\ProductImages\\a58d9e95-7b9c-4101-8945-780c14bb82a1.webp",
+      "PackagePath": "staticwebassets\\ProductImages\\a58d9e95-7b9c-4101-8945-780c14bb82a1.webp"
+    },
+    {
+      "Id": "D:\\Projelerim\\RentalApp\\backend\\RentallApp\\RentallApp.Api\\wwwroot\\ProductImages\\b46ad37a-f49e-4142-b9ae-28227af867be.webp",
+      "PackagePath": "staticwebassets\\ProductImages\\b46ad37a-f49e-4142-b9ae-28227af867be.webp"
+    },
+    {
+      "Id": "D:\\Projelerim\\RentalApp\\backend\\RentallApp\\RentallApp.Api\\wwwroot\\ProductImages\\d42d12eb-ee6f-4119-a11e-d2d5a070c4d2.webp",
+      "PackagePath": "staticwebassets\\ProductImages\\d42d12eb-ee6f-4119-a11e-d2d5a070c4d2.webp"
+    },
+    {
+      "Id": "D:\\Projelerim\\RentalApp\\backend\\RentallApp\\RentallApp.Api\\wwwroot\\ProductImages\\eb4e91c8-34d4-470c-855e-eabce0ef1d74.webp",
+      "PackagePath": "staticwebassets\\ProductImages\\eb4e91c8-34d4-470c-855e-eabce0ef1d74.webp"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.RentallApp.Api.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.RentallApp.Api.props",
+      "PackagePath": "build\\RentallApp.Api.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.RentallApp.Api.props",
+      "PackagePath": "buildMultiTargeting\\RentallApp.Api.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.RentallApp.Api.props",
+      "PackagePath": "buildTransitive\\RentallApp.Api.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

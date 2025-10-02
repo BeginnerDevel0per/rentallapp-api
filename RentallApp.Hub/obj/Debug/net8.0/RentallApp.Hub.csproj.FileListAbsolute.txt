@@ -1,0 +1,11 @@
+D:\Projelerim\RentalApp\backend\RentallApp\RentallApp.Hub\bin\Debug\net8.0\RentallApp.Hub.deps.json
+D:\Projelerim\RentalApp\backend\RentallApp\RentallApp.Hub\bin\Debug\net8.0\RentallApp.Hub.dll
+D:\Projelerim\RentalApp\backend\RentallApp\RentallApp.Hub\bin\Debug\net8.0\RentallApp.Hub.pdb
+D:\Projelerim\RentalApp\backend\RentallApp\RentallApp.Hub\obj\Debug\net8.0\RentallApp.Hub.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projelerim\RentalApp\backend\RentallApp\RentallApp.Hub\obj\Debug\net8.0\RentallApp.Hub.AssemblyInfoInputs.cache
+D:\Projelerim\RentalApp\backend\RentallApp\RentallApp.Hub\obj\Debug\net8.0\RentallApp.Hub.AssemblyInfo.cs
+D:\Projelerim\RentalApp\backend\RentallApp\RentallApp.Hub\obj\Debug\net8.0\RentallApp.Hub.csproj.CoreCompileInputs.cache
+D:\Projelerim\RentalApp\backend\RentallApp\RentallApp.Hub\obj\Debug\net8.0\RentallApp.Hub.dll
+D:\Projelerim\RentalApp\backend\RentallApp\RentallApp.Hub\obj\Debug\net8.0\refint\RentallApp.Hub.dll
+D:\Projelerim\RentalApp\backend\RentallApp\RentallApp.Hub\obj\Debug\net8.0\RentallApp.Hub.pdb
+D:\Projelerim\RentalApp\backend\RentallApp\RentallApp.Hub\obj\Debug\net8.0\ref\RentallApp.Hub.dll
