@@ -10,7 +10,7 @@ namespace RentallApp.Core.Repositories
 {
     public interface IProductRepository : IGenericRepository<Product>
     {
-        Task<List<ProductDto>> ProductFilter(
+        Task<List<Product>> GetFilteredProductsAsync(
     string? mainCategory,
     string? subCategory,
     decimal? minPrice,

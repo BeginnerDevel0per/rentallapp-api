@@ -1,0 +1,8 @@
+wwwroot\EmailTemplate\EmailVerificationTemplate.html
+wwwroot\EmailTemplate\ForgotPasswordTemplate.html
+wwwroot\ProductImages\9c0fcc28-f9b0-4c2b-838f-4e897f522705.webp
+wwwroot\ProductImages\a58d9e95-7b9c-4101-8945-780c14bb82a1.webp
+wwwroot\ProductImages\b46ad37a-f49e-4142-b9ae-28227af867be.webp
+wwwroot\ProductImages\d25e73c1-c018-41e8-9c5f-c80266bd6770.webp
+wwwroot\ProductImages\d42d12eb-ee6f-4119-a11e-d2d5a070c4d2.webp
+wwwroot\ProductImages\eb4e91c8-34d4-470c-855e-eabce0ef1d74.webp

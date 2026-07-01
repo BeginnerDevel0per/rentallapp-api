@@ -50,9 +50,9 @@ namespace RentallApp.Service.Services
             return subCategories;
         }
 
-        public async Task<List<SubCategory>> GetSubCategoriesByMainCategoryName(string mainCategoryName)
+        public async Task<List<SubCategory>> GetSubCategoriesByMainCategoryName(string mainCategoryNameSlug)
         {
-            var subCategories = await _subCategoryService.Where(x => x.MainCategory.Name.ToLower() == mainCategoryName.ToLower()).ToListAsync();
+            var subCategories = await _subCategoryService.Where(x => x.MainCategory.Slug.ToLower() == mainCategoryNameSlug.ToLower()).ToListAsync();
 
             if (subCategories == null)
                 throw new ClientSideException("Kategori bulunamadı.");

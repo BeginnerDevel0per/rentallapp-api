@@ -9,6 +9,8 @@ namespace RentallApp.Entity.Entites
     public class SubCategory :BaseEntity
     {
         public string Name { get; set; }
+
+        public string Slug { get; set; } // Örn: "ev-esyasi"
         public Guid MainCategoryId { get; set; }
         public MainCategory MainCategory { get; set; }
 

@@ -36,7 +36,10 @@
       },
       "RentallApp.Entity/1.0.0": {
         "runtime": {
-          "RentallApp.Entity.dll": {}
+          "RentallApp.Entity.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
         }
       },
       "RentallApp.Shared/1.0.0": {
@@ -44,7 +47,10 @@
           "Microsoft.AspNetCore.Http.Features": "2.3.0"
         },
         "runtime": {
-          "RentallApp.Shared.dll": {}
+          "RentallApp.Shared.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
         }
       }
     }

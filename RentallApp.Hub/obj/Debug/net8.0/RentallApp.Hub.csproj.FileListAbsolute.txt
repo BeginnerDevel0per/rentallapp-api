@@ -9,3 +9,4 @@ D:\Projelerim\RentalApp\backend\RentallApp\RentallApp.Hub\obj\Debug\net8.0\Renta
 D:\Projelerim\RentalApp\backend\RentallApp\RentallApp.Hub\obj\Debug\net8.0\refint\RentallApp.Hub.dll
 D:\Projelerim\RentalApp\backend\RentallApp\RentallApp.Hub\obj\Debug\net8.0\RentallApp.Hub.pdb
 D:\Projelerim\RentalApp\backend\RentallApp\RentallApp.Hub\obj\Debug\net8.0\ref\RentallApp.Hub.dll
+D:\Projelerim\RentalApp\backend\RentallApp\RentallApp.Hub\obj\Debug\net8.0\RentallApp.Hub.sourcelink.json

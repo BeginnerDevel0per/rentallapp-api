@@ -6,6 +6,7 @@ using RentallApp.Core.Services;
 using RentallApp.Core.StorageService;
 using RentallApp.Core.UnitOfWork;
 using RentallApp.Entity.Entites;
+using RentallApp.Repository.Repositories;
 using RentallApp.Service.Exceptions;
 using RentallApp.Shared.DTOs;
 using RentallApp.Shared.DTOs.UserDtos;
@@ -20,13 +21,13 @@ namespace RentallApp.Service.Services
     public class ProductService : GenericService<Product>, IProductService
     {
         private readonly ISubCategoryService _subCategoryService;
-        private readonly IProductImageService _ProductImageStorageService;
+        private readonly IStorageService _ProductImageStorageService;
         private readonly IGetInformationFromToken _GetInformationFromToken;
         private readonly IGenericService<Rental> _RentalService;
         private readonly IMapper _Mapper;
         private readonly IGenericService<ProductComment> _ProductCommentService;
         private readonly IProductRepository _ProductRepository;
-        public ProductService(IProductRepository genericRepository, IUnitOfWork unitOfWork, ISubCategoryService subCategoryService, IProductImageService productStorageImageService, IGetInformationFromToken getInformationFromToken, IMapper mapper, IGenericService<Rental> rentalService = null, IGenericService<ProductComment> productCommentService = null) : base(genericRepository, unitOfWork)
+        public ProductService(IProductRepository genericRepository, IUnitOfWork unitOfWork, ISubCategoryService subCategoryService, IStorageService productStorageImageService, IGetInformationFromToken getInformationFromToken, IMapper mapper, IGenericService<Rental> rentalService = null, IGenericService<ProductComment> productCommentService = null) : base(genericRepository, unitOfWork)
         {
             _ProductRepository = genericRepository;
             _subCategoryService = subCategoryService;
@@ -211,9 +212,37 @@ namespace RentallApp.Service.Services
             await _unitOfWork.CommitAsync();
         }
 
-        public async Task<List<ProductDto>> ProductFilter(string? mainCategory,string? subCategory,decimal? minPrice,decimal? maxPrice,string? sortBy) // lowPrice, highPrice, newest, rating)
+        public async Task<List<ProductDto>> ProductFilterAsync(
+      string? mainCategorySlug,
+      string? subCategorySlug,
+      decimal? minPrice,
+      decimal? maxPrice,
+      string? sortBy)
         {
-            return await _ProductRepository.ProductFilter(mainCategory,subCategory,minPrice,maxPrice,sortBy);
+            // 1. Veriyi Repository'den çek
+            var rawProducts = await _ProductRepository.GetFilteredProductsAsync(
+                mainCategorySlug, subCategorySlug, minPrice, maxPrice, sortBy);
+
+            // 2. İş kurallarını (Business Logic) uygula
+            var validProducts = rawProducts
+                .Where(p => p.IsPublish && p.Stock > 0)
+                .ToList();
+
+            // 3. DTO'ya dönüştür (Mapping)
+            var productDtos = validProducts.Select(p => new ProductDto
+            {
+                Id = p.Id,
+                Name = p.Name,
+                PricePerDay = p.PricePerDay,
+                AverageRating = p.ProductComments.Any() ? p.ProductComments.Average(c => c.Rating) : 0,
+                CommentCount = p.ProductComments.Count(),
+                ProductImages = p.ProductImages?.Select(img => new ProductImagesDto
+                {
+                    Path = img.Path
+                }).ToList() ?? new List<ProductImagesDto>()
+            }).ToList();
+
+            return productDtos;
         }
     }
 }

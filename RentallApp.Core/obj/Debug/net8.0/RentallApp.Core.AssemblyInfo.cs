@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("RentallApp.Core")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+91350c86cf0722d9fdb43cac79248e83d9a7db21")]
 [assembly: System.Reflection.AssemblyProductAttribute("RentallApp.Core")]
 [assembly: System.Reflection.AssemblyTitleAttribute("RentallApp.Core")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -24,7 +24,7 @@ namespace RentallApp.Api.Controllers
         public async Task<IActionResult> GetProductsFilter(string? mainCategory, string? subCategory, decimal? minPrice, decimal? maxPrice, string? sortBy)
         {// ürün getir
 
-            return Ok(CustomResponseDto<List<ProductDto>>.SuccessResponse(await _ProductService.ProductFilter(mainCategory, subCategory, minPrice, maxPrice, sortBy)));
+            return Ok(CustomResponseDto<List<ProductDto>>.SuccessResponse(await _ProductService.ProductFilterAsync(mainCategory, subCategory, minPrice, maxPrice, sortBy)));
         }
 
         [HttpGet("{Id}")]

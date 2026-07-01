@@ -69,12 +69,12 @@ var app = builder.Build();
 
 
 // Seed iþlemi burada yapýlýr:
-using (var scope = app.Services.CreateScope())
-{
-    var services = scope.ServiceProvider;
-    var context = services.GetRequiredService<AppDbContext>();
-    await RandomSeedData.InitializeAsync(context);
-}
+//using (var scope = app.Services.CreateScope())
+//{
+//    var services = scope.ServiceProvider;
+//    var context = services.GetRequiredService<AppDbContext>();
+//    await RandomSeedData.InitializeAsync(context);
+//}
 
 
 // Configure the HTTP request pipeline.

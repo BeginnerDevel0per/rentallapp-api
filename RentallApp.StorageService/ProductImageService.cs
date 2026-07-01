@@ -9,7 +9,7 @@ using System.Threading.Tasks;
 
 namespace RentallApp.StorageService
 {
-    public class ProductImageService : IProductImageService
+    public class ProductImageService : IStorageService
     {
 
         public Stream? GetImage(string PathName, string FolderPath)

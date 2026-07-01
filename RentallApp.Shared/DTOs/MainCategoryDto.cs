@@ -11,6 +11,7 @@ namespace RentallApp.Shared.DTOs
         public Guid Id { get; set; }
         public string Name { get; set; }
 
+        public string Slug { get; set; }
         public List<SubCategoryDto> SubCategories { get; set; }
     }
 }

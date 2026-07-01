@@ -13,53 +13,34 @@ namespace RentallApp.Repository.Repositories
 {
     public class ProductRepository : GenericRepository<Product>, IProductRepository
     {
-        public ProductRepository(AppDbContext context) : base(context)
-        {
-        }
+        public ProductRepository(AppDbContext context) : base(context) { }
 
-        public async Task<List<ProductDto>> ProductFilter(
-     string? mainCategory,
-     string? subCategory,
-     decimal? minPrice,
-     decimal? maxPrice,
-     string? sortBy // lowPrice, highPrice, newest, rating
- )
+        public async Task<List<Product>> GetFilteredProductsAsync(
+            string? mainCategorySlug,
+            string? subCategorySlug,
+            decimal? minPrice,
+            decimal? maxPrice,
+            string? sortBy)
         {
             var query = _dbContext.Products
-                .Include(p => p.SubCategories)
-                    .ThenInclude(sc => sc.MainCategory)
+                .Include(p => p.SubCategories).ThenInclude(sc => sc.MainCategory)
                 .Include(p => p.ProductImages)
                 .Include(p => p.ProductComments)
                 .Include(p => p.Rentals)
                 .AsQueryable();
 
-            // Ana kategori
-            if (!string.IsNullOrWhiteSpace(mainCategory))
-            {
-                var mainCatTrimmed = mainCategory.Trim().ToLower();
-                query = query.Where(p => p.SubCategories
-                    .Any(sc => sc.MainCategory != null &&
-                               sc.MainCategory.Name.Trim().ToLower() == mainCatTrimmed));
-            }
+            // SLUG üzerinden arama yapıyoruz (Çok daha performanslı)
+            if (!string.IsNullOrWhiteSpace(mainCategorySlug))
+                query = query.Where(p => p.SubCategories.Any(sc => sc.MainCategory.Slug == mainCategorySlug));
 
-            // Alt kategori
-            if (!string.IsNullOrWhiteSpace(subCategory))
-            {
-                var subCatTrimmed = subCategory.Trim().ToLower();
-                query = query.Where(p => p.SubCategories
-                    .Any(sc => sc.Name.ToLower() == subCatTrimmed));
-            }
-            // Fiyat aralığı
+            if (!string.IsNullOrWhiteSpace(subCategorySlug))
+                query = query.Where(p => p.SubCategories.Any(sc => sc.Slug == subCategorySlug));
+
             if (minPrice.HasValue)
                 query = query.Where(p => p.PricePerDay >= minPrice.Value);
 
             if (maxPrice.HasValue)
                 query = query.Where(p => p.PricePerDay <= maxPrice.Value);
-
-
-
-            // Yayında ve stokta olanlar
-            query = query.Where(p => p.IsPublish && p.Stock > 0);
 
             // Sıralama
             query = sortBy switch
@@ -67,34 +48,11 @@ namespace RentallApp.Repository.Repositories
                 "lowPrice" => query.OrderBy(p => p.PricePerDay),
                 "highPrice" => query.OrderByDescending(p => p.PricePerDay),
                 "newest" => query.OrderByDescending(p => p.CreateDate),
-                "rating" => query.OrderByDescending(p => p.ProductComments.Any()
-                                        ? p.ProductComments.Average(c => c.Rating)
-                                        : 0),
-                _ => query.OrderByDescending(p => p.CreateDate) // default: en yeni
+                "rating" => query.OrderByDescending(p => p.ProductComments.Any() ? p.ProductComments.Average(c => c.Rating) : 0),
+                _ => query.OrderByDescending(p => p.CreateDate)
             };
 
-            // Dto'ya map
-            var products = await query
-                .Select(p => new ProductDto
-                {
-                    Id = p.Id,
-                    Name = p.Name,
-                    PricePerDay = p.PricePerDay,
-                    AverageRating = p.ProductComments.Any()
-                        ? p.ProductComments.Average(c => c.Rating)
-                        : 0,
-                    CommentCount = p.ProductComments.Count(),
-                    ProductImages = p.ProductImages != null
-                        ? p.ProductImages.Select(img => new ProductImagesDto
-                        {
-                            Path = img.Path
-                        }).ToList()
-                        : new List<ProductImagesDto>()
-                })
-                .ToListAsync();
-
-            return products;
+            return await query.ToListAsync();
         }
-
     }
 }

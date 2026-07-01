@@ -7,7 +7,7 @@ using System.Threading.Tasks;
 
 namespace RentallApp.Core.StorageService
 {
-    public interface IProductImageService
+    public interface IStorageService
     {
         Stream? GetImage(string PathName, string FolderPath);
 

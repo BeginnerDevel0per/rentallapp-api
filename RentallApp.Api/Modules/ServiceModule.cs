@@ -35,7 +35,7 @@ namespace RentallApp.Api.Modules
 
             builder.RegisterType<GetInformationFromToken>().As<IGetInformationFromToken>().InstancePerLifetimeScope();
 
-            builder.RegisterType<ProductImageService>().As<IProductImageService>().InstancePerLifetimeScope();
+            builder.RegisterType<ProductImageService>().As<IStorageService>().InstancePerLifetimeScope();
 
             var serviceAssembly = Assembly.GetAssembly(typeof(GenericService<>));//Get Service layer.
 

@@ -1,34 +1,38 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "D:\\Projelerim\\RentalApp\\backend\\RentallApp\\",
+  "WorkspaceRootPath": "E:\\Projelerim\\RentalApp\\backend\\RentallApp\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{33E8E854-855F-4C6C-B1C7-F2BEEFB1FC90}|RentallApp.Api\\RentallApp.Api.csproj|d:\\projelerim\\rentalapp\\backend\\rentallapp\\rentallapp.api\\controllers\\maincategorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{33E8E854-855F-4C6C-B1C7-F2BEEFB1FC90}|RentallApp.Api\\RentallApp.Api.csproj|solutionrelative:rentallapp.api\\controllers\\maincategorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D07A8DF6-8AC3-4E12-8E4A-DC8BDF4098AB}|RentallApp.Core\\RentallApp.Core.csproj|d:\\projelerim\\rentalapp\\backend\\rentallapp\\rentallapp.core\\services\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D07A8DF6-8AC3-4E12-8E4A-DC8BDF4098AB}|RentallApp.Core\\RentallApp.Core.csproj|solutionrelative:rentallapp.core\\services\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{33E8E854-855F-4C6C-B1C7-F2BEEFB1FC90}|RentallApp.Api\\RentallApp.Api.csproj|d:\\projelerim\\rentalapp\\backend\\rentallapp\\rentallapp.api\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{33E8E854-855F-4C6C-B1C7-F2BEEFB1FC90}|RentallApp.Api\\RentallApp.Api.csproj|solutionrelative:rentallapp.api\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0F65C52C-93D5-4462-AFF9-7279A637EC96}|RentallApp.Service\\RentallApp.Service.csproj|d:\\projelerim\\rentalapp\\backend\\rentallapp\\rentallapp.service\\services\\maincategoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0F65C52C-93D5-4462-AFF9-7279A637EC96}|RentallApp.Service\\RentallApp.Service.csproj|solutionrelative:rentallapp.service\\services\\maincategoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{DD7C2992-F486-401C-8C31-17E1FF06AB2A}|RentallApp.Repository\\RentallApp.Repository.csproj|d:\\projelerim\\rentalapp\\backend\\rentallapp\\rentallapp.repository\\repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DD7C2992-F486-401C-8C31-17E1FF06AB2A}|RentallApp.Repository\\RentallApp.Repository.csproj|solutionrelative:rentallapp.repository\\repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0F65C52C-93D5-4462-AFF9-7279A637EC96}|RentallApp.Service\\RentallApp.Service.csproj|d:\\projelerim\\rentalapp\\backend\\rentallapp\\rentallapp.service\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{0F65C52C-93D5-4462-AFF9-7279A637EC96}|RentallApp.Service\\RentallApp.Service.csproj|e:\\projelerim\\rentalapp\\backend\\rentallapp\\rentallapp.service\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{0F65C52C-93D5-4462-AFF9-7279A637EC96}|RentallApp.Service\\RentallApp.Service.csproj|solutionrelative:rentallapp.service\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{587F3E32-C1F3-421A-A793-7813BB763A24}|RentallApp.Entity\\RentallApp.Entity.csproj|d:\\projelerim\\rentalapp\\backend\\rentallapp\\rentallapp.entity\\entites\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{587F3E32-C1F3-421A-A793-7813BB763A24}|RentallApp.Entity\\RentallApp.Entity.csproj|solutionrelative:rentallapp.entity\\entites\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{33E8E854-855F-4C6C-B1C7-F2BEEFB1FC90}|RentallApp.Api\\RentallApp.Api.csproj|e:\\projelerim\\rentalapp\\backend\\rentallapp\\rentallapp.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{33E8E854-855F-4C6C-B1C7-F2BEEFB1FC90}|RentallApp.Api\\RentallApp.Api.csproj|solutionrelative:rentallapp.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33E8E854-855F-4C6C-B1C7-F2BEEFB1FC90}|RentallApp.Api\\RentallApp.Api.csproj|e:\\projelerim\\rentalapp\\backend\\rentallapp\\rentallapp.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{33E8E854-855F-4C6C-B1C7-F2BEEFB1FC90}|RentallApp.Api\\RentallApp.Api.csproj|solutionrelative:rentallapp.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33E8E854-855F-4C6C-B1C7-F2BEEFB1FC90}|RentallApp.Api\\RentallApp.Api.csproj|e:\\projelerim\\rentalapp\\backend\\rentallapp\\rentallapp.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33E8E854-855F-4C6C-B1C7-F2BEEFB1FC90}|RentallApp.Api\\RentallApp.Api.csproj|solutionrelative:rentallapp.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33E8E854-855F-4C6C-B1C7-F2BEEFB1FC90}|RentallApp.Api\\RentallApp.Api.csproj|e:\\projelerim\\rentalapp\\backend\\rentallapp\\rentallapp.api\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33E8E854-855F-4C6C-B1C7-F2BEEFB1FC90}|RentallApp.Api\\RentallApp.Api.csproj|solutionrelative:rentallapp.api\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3122D0D8-55C3-467F-8C32-ED5FBCD07003}|RentallApp.StorageService\\RentallApp.StorageService.csproj|e:\\projelerim\\rentalapp\\backend\\rentallapp\\rentallapp.storageservice\\productimageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3122D0D8-55C3-467F-8C32-ED5FBCD07003}|RentallApp.StorageService\\RentallApp.StorageService.csproj|solutionrelative:rentallapp.storageservice\\productimageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD7C2992-F486-401C-8C31-17E1FF06AB2A}|RentallApp.Repository\\RentallApp.Repository.csproj|e:\\projelerim\\rentalapp\\backend\\rentallapp\\rentallapp.repository\\seeds\\cartseed.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD7C2992-F486-401C-8C31-17E1FF06AB2A}|RentallApp.Repository\\RentallApp.Repository.csproj|solutionrelative:rentallapp.repository\\seeds\\cartseed.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD7C2992-F486-401C-8C31-17E1FF06AB2A}|RentallApp.Repository\\RentallApp.Repository.csproj|e:\\projelerim\\rentalapp\\backend\\rentallapp\\rentallapp.repository\\context\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD7C2992-F486-401C-8C31-17E1FF06AB2A}|RentallApp.Repository\\RentallApp.Repository.csproj|solutionrelative:rentallapp.repository\\context\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -38,7 +42,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 4,
           "Children": [
             {
               "$type": "Bookmark",
@@ -46,88 +50,101 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "MainCategoryController.cs",
-              "DocumentMoniker": "D:\\Projelerim\\RentalApp\\backend\\RentallApp\\RentallApp.Api\\Controllers\\MainCategoryController.cs",
-              "RelativeDocumentMoniker": "RentallApp.Api\\Controllers\\MainCategoryController.cs",
-              "ToolTip": "D:\\Projelerim\\RentalApp\\backend\\RentallApp\\RentallApp.Api\\Controllers\\MainCategoryController.cs",
-              "RelativeToolTip": "RentallApp.Api\\Controllers\\MainCategoryController.cs",
-              "ViewState": "AQIAACEAAAAAAAAAAAAYwDUAAAAIAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-17T14:43:29.971Z",
+              "DocumentIndex": 1,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "E:\\Projelerim\\RentalApp\\backend\\RentallApp\\RentallApp.Api\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "RentallApp.Api\\appsettings.Development.json",
+              "ToolTip": "E:\\Projelerim\\RentalApp\\backend\\RentallApp\\RentallApp.Api\\appsettings.Development.json",
+              "RelativeToolTip": "RentallApp.Api\\appsettings.Development.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABwAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-29T01:46:37.552Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "MainCategoryService.cs",
-              "DocumentMoniker": "D:\\Projelerim\\RentalApp\\backend\\RentallApp\\RentallApp.Service\\Services\\MainCategoryService.cs",
-              "RelativeDocumentMoniker": "RentallApp.Service\\Services\\MainCategoryService.cs",
-              "ToolTip": "D:\\Projelerim\\RentalApp\\backend\\RentallApp\\RentallApp.Service\\Services\\MainCategoryService.cs",
-              "RelativeToolTip": "RentallApp.Service\\Services\\MainCategoryService.cs",
-              "ViewState": "AQIAABgAAAAAAAAAAAAQwDoAAAAAAAAA",
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\Projelerim\\RentalApp\\backend\\RentallApp\\RentallApp.Api\\Program.cs",
+              "RelativeDocumentMoniker": "RentallApp.Api\\Program.cs",
+              "ToolTip": "E:\\Projelerim\\RentalApp\\backend\\RentallApp\\RentallApp.Api\\Program.cs",
+              "RelativeToolTip": "RentallApp.Api\\Program.cs",
+              "ViewState": "AQIAADkAAAAAAAAAAAAiwEcAAAAwAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-17T14:42:04.182Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "ProductRepository.cs",
-              "DocumentMoniker": "D:\\Projelerim\\RentalApp\\backend\\RentallApp\\RentallApp.Repository\\Repositories\\ProductRepository.cs",
-              "RelativeDocumentMoniker": "RentallApp.Repository\\Repositories\\ProductRepository.cs",
-              "ToolTip": "D:\\Projelerim\\RentalApp\\backend\\RentallApp\\RentallApp.Repository\\Repositories\\ProductRepository.cs",
-              "RelativeToolTip": "RentallApp.Repository\\Repositories\\ProductRepository.cs",
-              "ViewState": "AQIAACEAAAAAAAAAAAAYwDMAAAAcAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-16T11:22:28.987Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "Product.cs",
-              "DocumentMoniker": "D:\\Projelerim\\RentalApp\\backend\\RentallApp\\RentallApp.Entity\\Entites\\Product.cs",
-              "RelativeDocumentMoniker": "RentallApp.Entity\\Entites\\Product.cs",
-              "ToolTip": "D:\\Projelerim\\RentalApp\\backend\\RentallApp\\RentallApp.Entity\\Entites\\Product.cs",
-              "RelativeToolTip": "RentallApp.Entity\\Entites\\Product.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAABwAAAAFAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-13T12:18:41.003Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "IProductService.cs",
-              "DocumentMoniker": "D:\\Projelerim\\RentalApp\\backend\\RentallApp\\RentallApp.Core\\Services\\IProductService.cs",
-              "RelativeDocumentMoniker": "RentallApp.Core\\Services\\IProductService.cs",
-              "ToolTip": "D:\\Projelerim\\RentalApp\\backend\\RentallApp\\RentallApp.Core\\Services\\IProductService.cs",
-              "RelativeToolTip": "RentallApp.Core\\Services\\IProductService.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAB9AAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-12T13:10:25.683Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "ProductController.cs",
-              "DocumentMoniker": "D:\\Projelerim\\RentalApp\\backend\\RentallApp\\RentallApp.Api\\Controllers\\ProductController.cs",
-              "RelativeDocumentMoniker": "RentallApp.Api\\Controllers\\ProductController.cs",
-              "ToolTip": "D:\\Projelerim\\RentalApp\\backend\\RentallApp\\RentallApp.Api\\Controllers\\ProductController.cs",
-              "RelativeToolTip": "RentallApp.Api\\Controllers\\ProductController.cs",
-              "ViewState": "AQIAAFoAAAAAAAAAAAAqwBoAAACcAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-12T13:06:53.394Z"
+              "WhenOpened": "2025-10-21T10:08:04.858Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 5,
-              "Title": "ProductService.cs",
-              "DocumentMoniker": "D:\\Projelerim\\RentalApp\\backend\\RentallApp\\RentallApp.Service\\Services\\ProductService.cs",
-              "RelativeDocumentMoniker": "RentallApp.Service\\Services\\ProductService.cs",
-              "ToolTip": "D:\\Projelerim\\RentalApp\\backend\\RentallApp\\RentallApp.Service\\Services\\ProductService.cs",
-              "RelativeToolTip": "RentallApp.Service\\Services\\ProductService.cs",
-              "ViewState": "AQIAAIMAAAAAAAAAAAAswNcAAAA5AAAA",
+              "Title": "ProductImageService.cs",
+              "DocumentMoniker": "E:\\Projelerim\\RentalApp\\backend\\RentallApp\\RentallApp.StorageService\\ProductImageService.cs",
+              "RelativeDocumentMoniker": "RentallApp.StorageService\\ProductImageService.cs",
+              "ToolTip": "E:\\Projelerim\\RentalApp\\backend\\RentallApp\\RentallApp.StorageService\\ProductImageService.cs",
+              "RelativeToolTip": "RentallApp.StorageService\\ProductImageService.cs",
+              "ViewState": "AQIAAAUAAAAAAAAAAAAAAA0AAAAAAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-11T08:18:45.018Z"
+              "WhenOpened": "2025-10-18T16:07:37.443Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProductService.cs",
+              "DocumentMoniker": "E:\\Projelerim\\RentalApp\\backend\\RentallApp\\RentallApp.Service\\Services\\ProductService.cs",
+              "RelativeDocumentMoniker": "RentallApp.Service\\Services\\ProductService.cs",
+              "ToolTip": "E:\\Projelerim\\RentalApp\\backend\\RentallApp\\RentallApp.Service\\Services\\ProductService.cs",
+              "RelativeToolTip": "RentallApp.Service\\Services\\ProductService.cs",
+              "ViewState": "AQIAAMQAAAAAAAAAAADwv9gAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T16:03:05.688Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\Projelerim\\RentalApp\\backend\\RentallApp\\RentallApp.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "RentallApp.Api\\appsettings.json",
+              "ToolTip": "E:\\Projelerim\\RentalApp\\backend\\RentallApp\\RentallApp.Api\\appsettings.json",
+              "RelativeToolTip": "RentallApp.Api\\appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-20T14:43:02.98Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "E:\\Projelerim\\RentalApp\\backend\\RentallApp\\RentallApp.Api\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "RentallApp.Api\\Controllers\\ProductController.cs",
+              "ToolTip": "E:\\Projelerim\\RentalApp\\backend\\RentallApp\\RentallApp.Api\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "RentallApp.Api\\Controllers\\ProductController.cs",
+              "ViewState": "AQIAADUAAAAAAAAAAAAswEkAAAA7AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T16:02:19.512Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CartSeed.cs",
+              "DocumentMoniker": "E:\\Projelerim\\RentalApp\\backend\\RentallApp\\RentallApp.Repository\\Seeds\\CartSeed.cs",
+              "RelativeDocumentMoniker": "RentallApp.Repository\\Seeds\\CartSeed.cs",
+              "ToolTip": "E:\\Projelerim\\RentalApp\\backend\\RentallApp\\RentallApp.Repository\\Seeds\\CartSeed.cs",
+              "RelativeToolTip": "RentallApp.Repository\\Seeds\\CartSeed.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAA0AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T14:26:43.117Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "E:\\Projelerim\\RentalApp\\backend\\RentallApp\\RentallApp.Repository\\Context\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "RentallApp.Repository\\Context\\AppDbContext.cs",
+              "ToolTip": "E:\\Projelerim\\RentalApp\\backend\\RentallApp\\RentallApp.Repository\\Context\\AppDbContext.cs",
+              "RelativeToolTip": "RentallApp.Repository\\Context\\AppDbContext.cs",
+              "ViewState": "AQIAACEAAAAAAAAAAAAywDsAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T14:25:26.15Z"
             }
           ]
         }

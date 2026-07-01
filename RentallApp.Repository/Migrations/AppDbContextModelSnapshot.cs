@@ -164,12 +164,122 @@ namespace RentallApp.Repository.Migrations
                         .IsRequired()
                         .HasColumnType("nvarchar(max)");
 
+                    b.Property<string>("Slug")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
                     b.Property<DateTime?>("UpdateDate")
                         .HasColumnType("datetime2");
 
                     b.HasKey("Id");
 
                     b.ToTable("MainCategories");
+
+                    b.HasData(
+                        new
+                        {
+                            Id = new Guid("10000000-0000-0000-0000-000000000001"),
+                            CreateDate = new DateTime(2024, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            IsRemove = false,
+                            Name = "Araçlar",
+                            Slug = "araclar"
+                        },
+                        new
+                        {
+                            Id = new Guid("20000000-0000-0000-0000-000000000002"),
+                            CreateDate = new DateTime(2024, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            IsRemove = false,
+                            Name = "Bilgisayar",
+                            Slug = "bilgisayar"
+                        },
+                        new
+                        {
+                            Id = new Guid("30000000-0000-0000-0000-000000000003"),
+                            CreateDate = new DateTime(2024, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            IsRemove = false,
+                            Name = "Ev Eşyası",
+                            Slug = "ev-esyasi"
+                        },
+                        new
+                        {
+                            Id = new Guid("40000000-0000-0000-0000-000000000004"),
+                            CreateDate = new DateTime(2024, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            IsRemove = false,
+                            Name = "Spor",
+                            Slug = "spor"
+                        },
+                        new
+                        {
+                            Id = new Guid("50000000-0000-0000-0000-000000000005"),
+                            CreateDate = new DateTime(2024, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            IsRemove = false,
+                            Name = "Kamera",
+                            Slug = "kamera"
+                        },
+                        new
+                        {
+                            Id = new Guid("60000000-0000-0000-0000-000000000006"),
+                            CreateDate = new DateTime(2024, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            IsRemove = false,
+                            Name = "Aletler",
+                            Slug = "aletler"
+                        },
+                        new
+                        {
+                            Id = new Guid("70000000-0000-0000-0000-000000000007"),
+                            CreateDate = new DateTime(2024, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            IsRemove = false,
+                            Name = "Nakliye",
+                            Slug = "nakliye"
+                        },
+                        new
+                        {
+                            Id = new Guid("80000000-0000-0000-0000-000000000008"),
+                            CreateDate = new DateTime(2024, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            IsRemove = false,
+                            Name = "Mobilya",
+                            Slug = "mobilya"
+                        },
+                        new
+                        {
+                            Id = new Guid("90000000-0000-0000-0000-000000000009"),
+                            CreateDate = new DateTime(2024, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            IsRemove = false,
+                            Name = "Alışveriş",
+                            Slug = "alisveris"
+                        },
+                        new
+                        {
+                            Id = new Guid("a0000000-0000-0000-0000-00000000000a"),
+                            CreateDate = new DateTime(2024, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            IsRemove = false,
+                            Name = "Mangal",
+                            Slug = "mangal"
+                        },
+                        new
+                        {
+                            Id = new Guid("b0000000-0000-0000-0000-00000000000b"),
+                            CreateDate = new DateTime(2024, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            IsRemove = false,
+                            Name = "Genel Elektronik",
+                            Slug = "genel-elektronik"
+                        },
+                        new
+                        {
+                            Id = new Guid("c0000000-0000-0000-0000-00000000000c"),
+                            CreateDate = new DateTime(2024, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            IsRemove = false,
+                            Name = "Giyim & Moda",
+                            Slug = "giyim-moda"
+                        },
+                        new
+                        {
+                            Id = new Guid("d0000000-0000-0000-0000-00000000000d"),
+                            CreateDate = new DateTime(2024, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            IsRemove = false,
+                            Name = "Hobi & Eğlence",
+                            Slug = "hobi-eglence"
+                        });
                 });
 
             modelBuilder.Entity("RentallApp.Entity.Entites.PasswordReset", b =>
@@ -387,6 +497,10 @@ namespace RentallApp.Repository.Migrations
                         .IsRequired()
                         .HasColumnType("nvarchar(max)");
 
+                    b.Property<string>("Slug")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
                     b.Property<DateTime?>("UpdateDate")
                         .HasColumnType("datetime2");
 
@@ -395,6 +509,422 @@ namespace RentallApp.Repository.Migrations
                     b.HasIndex("MainCategoryId");
 
                     b.ToTable("SubCategories");
+
+                    b.HasData(
+                        new
+                        {
+                            Id = new Guid("10000000-0000-0000-0001-000000000001"),
+                            CreateDate = new DateTime(2024, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            IsRemove = false,
+                            MainCategoryId = new Guid("10000000-0000-0000-0000-000000000001"),
+                            Name = "Otomobil",
+                            Slug = "otomobil"
+                        },
+                        new
+                        {
+                            Id = new Guid("10000000-0000-0000-0001-000000000002"),
+                            CreateDate = new DateTime(2024, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            IsRemove = false,
+                            MainCategoryId = new Guid("10000000-0000-0000-0000-000000000001"),
+                            Name = "Karavan",
+                            Slug = "karavan"
+                        },
+                        new
+                        {
+                            Id = new Guid("10000000-0000-0000-0001-000000000003"),
+                            CreateDate = new DateTime(2024, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            IsRemove = false,
+                            MainCategoryId = new Guid("10000000-0000-0000-0000-000000000001"),
+                            Name = "Motosiklet & ATV",
+                            Slug = "motosiklet-atv"
+                        },
+                        new
+                        {
+                            Id = new Guid("10000000-0000-0000-0001-000000000004"),
+                            CreateDate = new DateTime(2024, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            IsRemove = false,
+                            MainCategoryId = new Guid("10000000-0000-0000-0000-000000000001"),
+                            Name = "Bisiklet & Scooter",
+                            Slug = "bisiklet-scooter"
+                        },
+                        new
+                        {
+                            Id = new Guid("20000000-0000-0000-0001-000000000001"),
+                            CreateDate = new DateTime(2024, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            IsRemove = false,
+                            MainCategoryId = new Guid("20000000-0000-0000-0000-000000000002"),
+                            Name = "Dizüstü (Laptop)",
+                            Slug = "dizustu-laptop"
+                        },
+                        new
+                        {
+                            Id = new Guid("20000000-0000-0000-0001-000000000002"),
+                            CreateDate = new DateTime(2024, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            IsRemove = false,
+                            MainCategoryId = new Guid("20000000-0000-0000-0000-000000000002"),
+                            Name = "Masaüstü & Monitör",
+                            Slug = "masaustu-monitor"
+                        },
+                        new
+                        {
+                            Id = new Guid("20000000-0000-0000-0001-000000000003"),
+                            CreateDate = new DateTime(2024, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            IsRemove = false,
+                            MainCategoryId = new Guid("20000000-0000-0000-0000-000000000002"),
+                            Name = "Tablet",
+                            Slug = "tablet"
+                        },
+                        new
+                        {
+                            Id = new Guid("20000000-0000-0000-0001-000000000004"),
+                            CreateDate = new DateTime(2024, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            IsRemove = false,
+                            MainCategoryId = new Guid("20000000-0000-0000-0000-000000000002"),
+                            Name = "Oyuncu Ekipmanları",
+                            Slug = "oyuncu-ekipmanlari"
+                        },
+                        new
+                        {
+                            Id = new Guid("30000000-0000-0000-0001-000000000001"),
+                            CreateDate = new DateTime(2024, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            IsRemove = false,
+                            MainCategoryId = new Guid("30000000-0000-0000-0000-000000000003"),
+                            Name = "Beyaz Eşya",
+                            Slug = "beyaz-esya"
+                        },
+                        new
+                        {
+                            Id = new Guid("30000000-0000-0000-0001-000000000002"),
+                            CreateDate = new DateTime(2024, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            IsRemove = false,
+                            MainCategoryId = new Guid("30000000-0000-0000-0000-000000000003"),
+                            Name = "Küçük Ev Aletleri",
+                            Slug = "kucuk-ev-aletleri"
+                        },
+                        new
+                        {
+                            Id = new Guid("30000000-0000-0000-0001-000000000003"),
+                            CreateDate = new DateTime(2024, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            IsRemove = false,
+                            MainCategoryId = new Guid("30000000-0000-0000-0000-000000000003"),
+                            Name = "Temizlik Robotları",
+                            Slug = "temizlik-robotlari"
+                        },
+                        new
+                        {
+                            Id = new Guid("40000000-0000-0000-0001-000000000001"),
+                            CreateDate = new DateTime(2024, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            IsRemove = false,
+                            MainCategoryId = new Guid("40000000-0000-0000-0000-000000000004"),
+                            Name = "Kamp Çadırı & Ekipmanları",
+                            Slug = "kamp-cadiri-ekipmanlari"
+                        },
+                        new
+                        {
+                            Id = new Guid("40000000-0000-0000-0001-000000000002"),
+                            CreateDate = new DateTime(2024, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            IsRemove = false,
+                            MainCategoryId = new Guid("40000000-0000-0000-0000-000000000004"),
+                            Name = "Kış Sporları (Kayak, Board)",
+                            Slug = "kis-sporlari-kayak-board"
+                        },
+                        new
+                        {
+                            Id = new Guid("40000000-0000-0000-0001-000000000003"),
+                            CreateDate = new DateTime(2024, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            IsRemove = false,
+                            MainCategoryId = new Guid("40000000-0000-0000-0000-000000000004"),
+                            Name = "Fitness Aletleri",
+                            Slug = "fitness-aletleri"
+                        },
+                        new
+                        {
+                            Id = new Guid("40000000-0000-0000-0001-000000000004"),
+                            CreateDate = new DateTime(2024, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            IsRemove = false,
+                            MainCategoryId = new Guid("40000000-0000-0000-0000-000000000004"),
+                            Name = "Su Sporları (Kano, Sörf)",
+                            Slug = "su-sporlari-kano-sorf"
+                        },
+                        new
+                        {
+                            Id = new Guid("50000000-0000-0000-0001-000000000001"),
+                            CreateDate = new DateTime(2024, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            IsRemove = false,
+                            MainCategoryId = new Guid("50000000-0000-0000-0000-000000000005"),
+                            Name = "Fotoğraf Makineleri",
+                            Slug = "fotograf-makineleri"
+                        },
+                        new
+                        {
+                            Id = new Guid("50000000-0000-0000-0001-000000000002"),
+                            CreateDate = new DateTime(2024, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            IsRemove = false,
+                            MainCategoryId = new Guid("50000000-0000-0000-0000-000000000005"),
+                            Name = "Video & Aksiyon Kameraları",
+                            Slug = "video-aksiyon-kameralari"
+                        },
+                        new
+                        {
+                            Id = new Guid("50000000-0000-0000-0001-000000000003"),
+                            CreateDate = new DateTime(2024, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            IsRemove = false,
+                            MainCategoryId = new Guid("50000000-0000-0000-0000-000000000005"),
+                            Name = "Lensler & Aksesuarlar",
+                            Slug = "lensler-aksesuarlar"
+                        },
+                        new
+                        {
+                            Id = new Guid("50000000-0000-0000-0001-000000000004"),
+                            CreateDate = new DateTime(2024, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            IsRemove = false,
+                            MainCategoryId = new Guid("50000000-0000-0000-0000-000000000005"),
+                            Name = "Drone",
+                            Slug = "drone"
+                        },
+                        new
+                        {
+                            Id = new Guid("60000000-0000-0000-0001-000000000001"),
+                            CreateDate = new DateTime(2024, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            IsRemove = false,
+                            MainCategoryId = new Guid("60000000-0000-0000-0000-000000000006"),
+                            Name = "Elektrikli El Aletleri",
+                            Slug = "elektrikli-el-aletleri"
+                        },
+                        new
+                        {
+                            Id = new Guid("60000000-0000-0000-0001-000000000002"),
+                            CreateDate = new DateTime(2024, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            IsRemove = false,
+                            MainCategoryId = new Guid("60000000-0000-0000-0000-000000000006"),
+                            Name = "Jeneratör & Kompresör",
+                            Slug = "jenerator-kompresor"
+                        },
+                        new
+                        {
+                            Id = new Guid("60000000-0000-0000-0001-000000000003"),
+                            CreateDate = new DateTime(2024, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            IsRemove = false,
+                            MainCategoryId = new Guid("60000000-0000-0000-0000-000000000006"),
+                            Name = "Bahçe Makineleri",
+                            Slug = "bahce-makineleri"
+                        },
+                        new
+                        {
+                            Id = new Guid("70000000-0000-0000-0001-000000000001"),
+                            CreateDate = new DateTime(2024, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            IsRemove = false,
+                            MainCategoryId = new Guid("70000000-0000-0000-0000-000000000007"),
+                            Name = "Panelvan & Kamyonet",
+                            Slug = "panelvan-kamyonet"
+                        },
+                        new
+                        {
+                            Id = new Guid("70000000-0000-0000-0001-000000000002"),
+                            CreateDate = new DateTime(2024, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            IsRemove = false,
+                            MainCategoryId = new Guid("70000000-0000-0000-0000-000000000007"),
+                            Name = "Araç Çekici & Römork",
+                            Slug = "arac-cekici-romork"
+                        },
+                        new
+                        {
+                            Id = new Guid("70000000-0000-0000-0001-000000000003"),
+                            CreateDate = new DateTime(2024, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            IsRemove = false,
+                            MainCategoryId = new Guid("70000000-0000-0000-0000-000000000007"),
+                            Name = "Taşıma Arabası & Ekipmanları",
+                            Slug = "tasima-arabasi-ekipmanlari"
+                        },
+                        new
+                        {
+                            Id = new Guid("80000000-0000-0000-0001-000000000001"),
+                            CreateDate = new DateTime(2024, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            IsRemove = false,
+                            MainCategoryId = new Guid("80000000-0000-0000-0000-000000000008"),
+                            Name = "Ofis & Çalışma Mobilyaları",
+                            Slug = "ofis-calisma-mobilyalari"
+                        },
+                        new
+                        {
+                            Id = new Guid("80000000-0000-0000-0001-000000000002"),
+                            CreateDate = new DateTime(2024, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            IsRemove = false,
+                            MainCategoryId = new Guid("80000000-0000-0000-0000-000000000008"),
+                            Name = "Bahçe & Dış Mekan Mobilyaları",
+                            Slug = "bahce-dis-mekan-mobilyalari"
+                        },
+                        new
+                        {
+                            Id = new Guid("80000000-0000-0000-0001-000000000003"),
+                            CreateDate = new DateTime(2024, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            IsRemove = false,
+                            MainCategoryId = new Guid("80000000-0000-0000-0000-000000000008"),
+                            Name = "Etkinlik & Organizasyon Mobilyaları",
+                            Slug = "etkinlik-organizasyon-mobilyalari"
+                        },
+                        new
+                        {
+                            Id = new Guid("90000000-0000-0000-0001-000000000001"),
+                            CreateDate = new DateTime(2024, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            IsRemove = false,
+                            MainCategoryId = new Guid("90000000-0000-0000-0000-000000000009"),
+                            Name = "Pop-up Mağaza & Stant",
+                            Slug = "pop-up-magaza-stant"
+                        },
+                        new
+                        {
+                            Id = new Guid("90000000-0000-0000-0001-000000000002"),
+                            CreateDate = new DateTime(2024, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            IsRemove = false,
+                            MainCategoryId = new Guid("90000000-0000-0000-0000-000000000009"),
+                            Name = "Yazar Kasa & Pos",
+                            Slug = "yazar-kasa-pos"
+                        },
+                        new
+                        {
+                            Id = new Guid("90000000-0000-0000-0001-000000000003"),
+                            CreateDate = new DateTime(2024, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            IsRemove = false,
+                            MainCategoryId = new Guid("90000000-0000-0000-0000-000000000009"),
+                            Name = "Vitrin & Manken",
+                            Slug = "vitrin-manken"
+                        },
+                        new
+                        {
+                            Id = new Guid("a0000000-0000-0000-0001-000000000001"),
+                            CreateDate = new DateTime(2024, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            IsRemove = false,
+                            MainCategoryId = new Guid("a0000000-0000-0000-0000-00000000000a"),
+                            Name = "Kömürlü Mangallar",
+                            Slug = "komurlu-mangallar"
+                        },
+                        new
+                        {
+                            Id = new Guid("a0000000-0000-0000-0001-000000000002"),
+                            CreateDate = new DateTime(2024, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            IsRemove = false,
+                            MainCategoryId = new Guid("a0000000-0000-0000-0000-00000000000a"),
+                            Name = "Gazlı Barbeküler",
+                            Slug = "gazli-barbekuler"
+                        },
+                        new
+                        {
+                            Id = new Guid("a0000000-0000-0000-0001-000000000003"),
+                            CreateDate = new DateTime(2024, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            IsRemove = false,
+                            MainCategoryId = new Guid("a0000000-0000-0000-0000-00000000000a"),
+                            Name = "Elektrikli Izgaralar",
+                            Slug = "elektrikli-izgaralar"
+                        },
+                        new
+                        {
+                            Id = new Guid("a0000000-0000-0000-0001-000000000004"),
+                            CreateDate = new DateTime(2024, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            IsRemove = false,
+                            MainCategoryId = new Guid("a0000000-0000-0000-0000-00000000000a"),
+                            Name = "Mangal Ekipmanları & Setleri",
+                            Slug = "mangal-ekipmanlari-setleri"
+                        },
+                        new
+                        {
+                            Id = new Guid("b0000000-0000-0000-0001-000000000001"),
+                            CreateDate = new DateTime(2024, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            IsRemove = false,
+                            MainCategoryId = new Guid("b0000000-0000-0000-0000-00000000000b"),
+                            Name = "Telefon & Aksesuar",
+                            Slug = "telefon-aksesuar"
+                        },
+                        new
+                        {
+                            Id = new Guid("b0000000-0000-0000-0001-000000000002"),
+                            CreateDate = new DateTime(2024, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            IsRemove = false,
+                            MainCategoryId = new Guid("b0000000-0000-0000-0000-00000000000b"),
+                            Name = "Ses Sistemleri & Amfiler",
+                            Slug = "ses-sistemleri-amfiler"
+                        },
+                        new
+                        {
+                            Id = new Guid("b0000000-0000-0000-0001-000000000003"),
+                            CreateDate = new DateTime(2024, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            IsRemove = false,
+                            MainCategoryId = new Guid("b0000000-0000-0000-0000-00000000000b"),
+                            Name = "Oyun Konsolları & VR",
+                            Slug = "oyun-konsollari-vr"
+                        },
+                        new
+                        {
+                            Id = new Guid("b0000000-0000-0000-0001-000000000004"),
+                            CreateDate = new DateTime(2024, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            IsRemove = false,
+                            MainCategoryId = new Guid("b0000000-0000-0000-0000-00000000000b"),
+                            Name = "Projeksiyon & TV",
+                            Slug = "projeksiyon-tv"
+                        },
+                        new
+                        {
+                            Id = new Guid("c0000000-0000-0000-0001-000000000001"),
+                            CreateDate = new DateTime(2024, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            IsRemove = false,
+                            MainCategoryId = new Guid("c0000000-0000-0000-0000-00000000000c"),
+                            Name = "Abiye & Gece Elbisesi",
+                            Slug = "abiye-gece-elbisesi"
+                        },
+                        new
+                        {
+                            Id = new Guid("c0000000-0000-0000-0001-000000000002"),
+                            CreateDate = new DateTime(2024, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            IsRemove = false,
+                            MainCategoryId = new Guid("c0000000-0000-0000-0000-00000000000c"),
+                            Name = "Gelinlik & Damatlık",
+                            Slug = "gelinlik-damatlik"
+                        },
+                        new
+                        {
+                            Id = new Guid("c0000000-0000-0000-0001-000000000003"),
+                            CreateDate = new DateTime(2024, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            IsRemove = false,
+                            MainCategoryId = new Guid("c0000000-0000-0000-0000-00000000000c"),
+                            Name = "Kostüm",
+                            Slug = "kostum"
+                        },
+                        new
+                        {
+                            Id = new Guid("c0000000-0000-0000-0001-000000000004"),
+                            CreateDate = new DateTime(2024, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            IsRemove = false,
+                            MainCategoryId = new Guid("c0000000-0000-0000-0000-00000000000c"),
+                            Name = "Lüks Çanta",
+                            Slug = "luks-canta"
+                        },
+                        new
+                        {
+                            Id = new Guid("d0000000-0000-0000-0001-000000000001"),
+                            CreateDate = new DateTime(2024, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            IsRemove = false,
+                            MainCategoryId = new Guid("d0000000-0000-0000-0000-00000000000d"),
+                            Name = "Müzik Aletleri",
+                            Slug = "muzik-aletleri"
+                        },
+                        new
+                        {
+                            Id = new Guid("d0000000-0000-0000-0001-000000000002"),
+                            CreateDate = new DateTime(2024, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            IsRemove = false,
+                            MainCategoryId = new Guid("d0000000-0000-0000-0000-00000000000d"),
+                            Name = "Kutu & Masa Oyunları",
+                            Slug = "kutu-masa-oyunlari"
+                        },
+                        new
+                        {
+                            Id = new Guid("d0000000-0000-0000-0001-000000000003"),
+                            CreateDate = new DateTime(2024, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            IsRemove = false,
+                            MainCategoryId = new Guid("d0000000-0000-0000-0000-00000000000d"),
+                            Name = "Sanat & Çizim Ekipmanları",
+                            Slug = "sanat-cizim-ekipmanlari"
+                        });
                 });
 
             modelBuilder.Entity("RentallApp.Entity.Entites.User", b =>

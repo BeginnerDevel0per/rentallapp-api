@@ -11,7 +11,12 @@ namespace RentallApp.Core.Services
 {
     public interface IProductService : IGenericService<Product>
     {
-        Task<List<ProductDto>> ProductFilter(string? mainCategory, string? subCategory, decimal? minPrice, decimal? maxPrice, string? sortBy);
+        Task<List<ProductDto>> ProductFilterAsync(
+       string? mainCategorySlug,
+       string? subCategorySlug,
+       decimal? minPrice,
+       decimal? maxPrice,
+       string? sortBy);
         Task<List<ProductCommentDto>> ProductComments(Guid ProductId);
         Task<PublishedProductDetailDto> PublishedProductDetail(Guid ProductId);
         Task<List<ProductByUserDto>> GetProductsByUser();
